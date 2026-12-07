@@ -21,7 +21,7 @@ This repository provides a working example of:
 
 ## Installation
 
-Before you start, make sure you have [Node.js](https://nodejs.org/) installed (version 18 or higher recommended).
+Before you start, make sure you have [Node.js](https://nodejs.org/) installed (version 22.12 or higher).
 
 You'll also need Playwright installed. If you don't have it yet, you can install it with:
 
@@ -91,4 +91,5 @@ After running the tests, check your TestMonitor instance to see the reported res
 
 ## License
 
-Copyright (c) TestMonitor | we are Cerios B.V. All rights reserved.
+Copyright (c) 2026 Cerios | TestMonitor BV
+All rights reserved.

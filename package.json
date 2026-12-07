@@ -18,14 +18,15 @@
   },
   "main": "index.js",
   "scripts": {},
-  "author": "TestMonitor | we are Cerios B.V.",
+  "author": "Cerios | TestMonitor BV",
+  "license": "SEE LICENSE IN LICENSE.md",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.56.0",
-    "@testmonitor/playwright-reporter": "^1.0.0",
-    "@types/node": "^24.7.1"
+    "@playwright/test": "^1.65.2",
+    "@testmonitor/playwright-reporter": "^1.1.0",
+    "@types/node": "^22.20.7"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=22.12.0"
   }
 }
