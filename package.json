@@ -19,7 +19,6 @@
   "main": "index.js",
   "scripts": {},
   "author": "Cerios | TestMonitor BV",
-  "license": "SEE LICENSE IN LICENSE.md",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
